@@ -1,0 +1,22 @@
+.navbar {
+  height: 60px;
+  padding: 0 20px;
+  background: rgba(0,0,0,0.4);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.navbar button {
+  padding: 8px 14px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  background: #6366f1;
+  color: white;
+}
+
+.wallet {
+  font-size: 0.9rem;
+  opacity: 0.8;
+}
